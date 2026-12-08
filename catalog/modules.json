@@ -1929,7 +1929,7 @@
     {
       "id": "reactive",
       "name": "Reactive Guests",
-      "version": "2.1.2",
+      "version": "2.4.0",
       "description": "Arrange saved reactive guests, manage lineup visibility and adjust their presentation.",
       "author": "Sethani",
       "category": "People",
@@ -1956,20 +1956,50 @@
         ],
         "legacyOptional": [
           "cameras",
-          "reactive-image-provider"
+          "reactive-image-provider",
+          "universal-dock"
+        ],
+        "features": [
+          {
+            "id": "settings",
+            "name": "Guest settings"
+          },
+          {
+            "id": "direct",
+            "name": "Direct guest display"
+          },
+          {
+            "id": "aggregate",
+            "name": "Optional aggregate display"
+          },
+          {
+            "id": "camera-assignment",
+            "name": "Optional Camera 2 assignment"
+          },
+          {
+            "id": "operation-initialize",
+            "name": "Initialize"
+          },
+          {
+            "id": "operation-assign-camera2",
+            "name": "Assign Camera2"
+          },
+          {
+            "id": "operation-health",
+            "name": "Health"
+          }
         ]
       },
       "dependencies": {
-        "modules": {
-          "universal-dock": "^1.1.1"
-        },
+        "modules": {},
         "optionalModules": {
           "cameras": "^2.0.0",
           "source-modules": "^1.0.0",
-          "universal-overlay": "^1.0.0"
+          "universal-overlay": "^1.0.0",
+          "universal-dock": "^1.1.1"
         },
         "capabilities": {},
-        "companion": ">=1.3.1"
+        "companion": ">=1.9.0"
       },
       "provides": [],
       "streamerbot": {
@@ -1987,12 +2017,12 @@
         ]
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/reactive-v2.1.2/reactive-2.1.2.streammodule",
-        "sha256": "8f06dc181abca69926c03d01f3f648a837c5badbb3bd391a363f913b1cbc25cf"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/reactive-v2.4.0/reactive-2.4.0.streammodule",
+        "sha256": "89fe2d965e2bbb19d16e37a0f452c88c15d3bce47ec1b7cacea6999d0b271eea"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

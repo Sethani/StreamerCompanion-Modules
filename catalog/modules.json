@@ -2158,8 +2158,8 @@
     {
       "id": "reminders",
       "name": "Reminders",
-      "version": "1.0.3",
-      "description": "Private viewer reminder backlogs with chat commands and dock-only management.",
+      "version": "1.3.0",
+      "description": "Private viewer reminder backlogs with chat commands and independent Companion controls.",
       "author": "Sethani",
       "category": "People",
       "integrations": {
@@ -2186,20 +2186,67 @@
         },
         "setup": [],
         "legacyRequired": [
-          "chat-routing",
-          "universal-dock",
           "streamerbot-websocket"
         ],
-        "legacyOptional": []
+        "legacyOptional": [
+          "universal-dock",
+          "chat-routing"
+        ],
+        "features": [
+          {
+            "id": "chat-settings",
+            "name": "Chat delivery settings"
+          },
+          {
+            "id": "storage",
+            "name": "Private backlog and Phone controls"
+          },
+          {
+            "id": "initialize",
+            "name": "Load or migrate saved reminders"
+          },
+          {
+            "id": "health",
+            "name": "Read-only native health"
+          },
+          {
+            "id": "complete",
+            "name": "Complete reminders"
+          },
+          {
+            "id": "restore",
+            "name": "Restore reminders"
+          },
+          {
+            "id": "delete",
+            "name": "Delete reminders"
+          },
+          {
+            "id": "add",
+            "name": "Chat reminder input"
+          },
+          {
+            "id": "list",
+            "name": "Own-reminder chat command"
+          },
+          {
+            "id": "text",
+            "name": "Basic Twitch replies"
+          },
+          {
+            "id": "routing",
+            "name": "Optional routed replies"
+          }
+        ]
       },
       "dependencies": {
-        "modules": {
-          "chat-routing": "^1.0.1",
-          "universal-dock": "^1.1.0"
+        "modules": {},
+        "optionalModules": {
+          "universal-dock": "^1.1.0",
+          "chat-routing": "^1.0.1"
         },
-        "optionalModules": {},
         "capabilities": {},
-        "companion": ">=1.3.1"
+        "companion": ">=1.10.0"
       },
       "provides": [],
       "streamerbot": {
@@ -2212,16 +2259,18 @@
           "Reminders - List Mine",
           "Reminders - Complete",
           "Reminders - Restore",
-          "Reminders - Delete"
+          "Reminders - Delete",
+          "Reminders - Send Chat",
+          "Reminders - Basic Chat"
         ]
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/reminders-v1.0.3/reminders-1.0.3.streammodule",
-        "sha256": "ab96ad24eaa7eb7a71c3d7d4c9f8be5cb030c156d720e61957de4a8fcce0e1a9"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/reminders-v1.3.0/reminders-1.3.0.streammodule",
+        "sha256": "50745ff6e8d8689c728c024e5fea75d82a95ed03eb970b2ca612d9292efbc5e2"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

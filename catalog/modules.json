@@ -3153,7 +3153,7 @@
     {
       "id": "video",
       "name": "Video Player",
-      "version": "2.5.0",
+      "version": "2.8.0",
       "description": "Play local videos with adjustable placement, sound and optional titles.",
       "author": "Sethani",
       "category": "Media",
@@ -3181,20 +3181,45 @@
         },
         "setup": [],
         "legacyRequired": [
-          "universal-dock",
           "streamerbot-websocket"
         ],
-        "legacyOptional": []
+        "legacyOptional": [
+          "universal-dock",
+          "universal-overlay",
+          "source-modules"
+        ],
+        "features": [
+          {
+            "id": "configuration",
+            "name": "Open media settings"
+          },
+          {
+            "id": "playback",
+            "name": "Playback actions and renderer protocol"
+          },
+          {
+            "id": "aggregate-display",
+            "name": "Playback through Universal Overlay"
+          },
+          {
+            "id": "operation-configure",
+            "name": "Configure"
+          },
+          {
+            "id": "operation-health",
+            "name": "Health"
+          }
+        ]
       },
       "dependencies": {
-        "modules": {
+        "modules": {},
+        "optionalModules": {
           "universal-dock": "^1.0.0",
           "universal-overlay": "^1.0.0",
           "source-modules": "^1.0.0"
         },
-        "optionalModules": {},
         "capabilities": {},
-        "companion": ">=1.2.0"
+        "companion": ">=1.9.0"
       },
       "provides": [],
       "streamerbot": {
@@ -3205,16 +3230,17 @@
           "Video - Health",
           "Video - Configure",
           "Video - Play",
-          "Video - Stop"
+          "Video - Stop",
+          "Video - Renderer"
         ]
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/video-v2.5.0/video-2.5.0.streammodule",
-        "sha256": "e4910b2f1e32cc25a242899f33b4ccf80618ab0227b88f1ddb8b5ed5a20da245"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/video-v2.8.0/video-2.8.0.streammodule",
+        "sha256": "f5e820669ac81b37e1db6f46ba54f4f4c1c4d2d905754f1005e29fd64043263c"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "a4b979a8160e167141ec263febeb30e5b531f647"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

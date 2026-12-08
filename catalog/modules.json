@@ -2369,7 +2369,7 @@
     {
       "id": "self-clips",
       "name": "Self Clip Shoutouts",
-      "version": "1.0.1",
+      "version": "1.5.0",
       "description": "Play your clips without repeats, with saved cycle history and phone controls.",
       "author": "Sethani",
       "category": "Media",
@@ -2419,18 +2419,62 @@
         "legacyRequired": [
           "streamerbot-websocket"
         ],
-        "legacyOptional": []
+        "legacyOptional": [
+          "universal-dock"
+        ],
+        "features": [
+          {
+            "id": "configuration",
+            "name": "Open configuration and cycle history"
+          },
+          {
+            "id": "playback",
+            "name": "Play self clips"
+          },
+          {
+            "id": "initialize",
+            "name": "Self Clips: Initialize"
+          },
+          {
+            "id": "health",
+            "name": "Self Clips: Health"
+          },
+          {
+            "id": "refresh",
+            "name": "Self Clips: Refresh"
+          },
+          {
+            "id": "return-recovery",
+            "name": "Self Clips: Return Last"
+          },
+          {
+            "id": "resolve-recovery",
+            "name": "Self Clips: Resolve Pending"
+          },
+          {
+            "id": "skip-recovery",
+            "name": "Self Clips: Skip Pending"
+          },
+          {
+            "id": "stop-recovery",
+            "name": "Self Clips: Stop"
+          },
+          {
+            "id": "history",
+            "name": "Self Clips: Show Clips"
+          }
+        ]
       },
       "dependencies": {
         "modules": {
-          "universal-dock": "^1.1.4",
-          "shoutout-clips": "^2.2.1"
+          "shoutout-clips": "^2.4.0"
         },
         "optionalModules": {
-          "phone-deck": "^2.0.5"
+          "phone-deck": "^2.0.5",
+          "universal-dock": "^1.1.4"
         },
         "capabilities": {},
-        "companion": ">=1.4.1"
+        "companion": ">=1.10.0"
       },
       "provides": [],
       "streamerbot": {
@@ -2449,12 +2493,12 @@
         ]
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/self-clips-v1.0.1/self-clips-1.0.1.streammodule",
-        "sha256": "ac54d11a3bfe70a7c0422cc3a2287d7f02cbab7a59905f1319eff730f155c9c2"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/self-clips-v1.5.0/self-clips-1.5.0.streammodule",
+        "sha256": "0d1f43f10eed7e0a28920adf3c7cf7b5bceb46018363e9bb68e2804f765fc2cb"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "a4b979a8160e167141ec263febeb30e5b531f647"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

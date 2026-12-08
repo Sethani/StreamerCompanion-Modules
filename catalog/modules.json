@@ -549,7 +549,7 @@
     {
       "id": "brb-rotation",
       "name": "BRB Rotation",
-      "version": "1.0.1",
+      "version": "1.6.0",
       "description": "Mix selected videos, followed-channel clips and self clips until you return.",
       "author": "Sethani",
       "category": "Media",
@@ -594,20 +594,72 @@
         "legacyRequired": [
           "streamerbot-websocket"
         ],
-        "legacyOptional": []
+        "legacyOptional": [
+          "universal-dock"
+        ],
+        "features": [
+          {
+            "id": "configuration",
+            "name": "Open settings and status"
+          },
+          {
+            "id": "videos",
+            "name": "Selected videos"
+          },
+          {
+            "id": "followed",
+            "name": "Followed-channel clips"
+          },
+          {
+            "id": "self",
+            "name": "Self clips"
+          },
+          {
+            "id": "stop-recovery",
+            "name": "Stop and return safely"
+          },
+          {
+            "id": "clear-recovery",
+            "name": "Confirmed pending ownership recovery"
+          },
+          {
+            "id": "settings",
+            "name": "Save stopped session settings"
+          },
+          {
+            "id": "health",
+            "name": "Read session and scene inventory"
+          },
+          {
+            "id": "initialize",
+            "name": "Initialize stopped session"
+          },
+          {
+            "id": "refresh",
+            "name": "Refresh followed clip cache"
+          },
+          {
+            "id": "toggle",
+            "name": "Explicit start or stop toggle"
+          },
+          {
+            "id": "command-stop-recovery",
+            "name": "Authorized Back command"
+          }
+        ]
       },
       "dependencies": {
-        "modules": {
-          "universal-dock": "^1.1.4",
-          "video": "^2.5.0",
-          "self-clips": "^1.0.1",
-          "shoutout-clips": "^2.2.1"
-        },
+        "modules": {},
         "optionalModules": {
-          "phone-deck": "^2.0.5"
+          "phone-deck": "^2.0.5",
+          "universal-dock": "^1.1.4",
+          "video": "^2.7.0",
+          "self-clips": "^1.0.1",
+          "shoutout-clips": "^2.4.0",
+          "auto-shoutouts": "^1.2.0"
         },
         "capabilities": {},
-        "companion": ">=1.4.1"
+        "companion": ">=1.10.0"
       },
       "provides": [],
       "streamerbot": {
@@ -628,12 +680,12 @@
         ]
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/brb-rotation-v1.0.1/brb-rotation-1.0.1.streammodule",
-        "sha256": "4f15837ded26691fc955c723d90e4cfa2e833f8ef7ba5c9116ccbadb56bccd10"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/brb-rotation-v1.6.0/brb-rotation-1.6.0.streammodule",
+        "sha256": "27a4bdff932cd82bc28ae5212b3e807c88ebb0b5ff038ac4da739fb82f59271f"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "a4b979a8160e167141ec263febeb30e5b531f647"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

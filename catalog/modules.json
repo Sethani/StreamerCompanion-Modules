@@ -3444,7 +3444,7 @@
     {
       "id": "wheel",
       "name": "Wheel",
-      "version": "2.1.4",
+      "version": "2.9.0",
       "description": "Create weighted profile wheels and spin them from the dock, Streamer.bot triggers or Phone Deck.",
       "author": "Sethani",
       "category": "Activities",
@@ -3467,29 +3467,146 @@
               "id": "status",
               "name": "Wheel status",
               "kind": "widget"
+            },
+            {
+              "id": "retry-checklist",
+              "name": "Retry Wheel checklist addition",
+              "kind": "form"
+            },
+            {
+              "id": "checklist-status",
+              "name": "Wheel checklist status",
+              "kind": "widget"
+            },
+            {
+              "id": "run-binding",
+              "name": "Run a saved Wheel binding",
+              "kind": "form"
+            },
+            {
+              "id": "enable-binding",
+              "name": "Enable Wheel binding",
+              "kind": "button"
+            },
+            {
+              "id": "disable-binding",
+              "name": "Pause Wheel binding",
+              "kind": "button"
+            },
+            {
+              "id": "bindings-status",
+              "name": "Wheel binding status",
+              "kind": "widget"
             }
           ]
         },
         "setup": [],
         "legacyRequired": [
-          "universal-dock",
           "streamerbot-websocket"
         ],
         "legacyOptional": [
           "source-modules",
-          "universal-overlay"
+          "universal-overlay",
+          "redeem-checklist",
+          "chat-routing",
+          "universal-dock",
+          "sound-player"
+        ],
+        "features": [
+          {
+            "id": "configuration",
+            "name": "Profile settings"
+          },
+          {
+            "id": "selection",
+            "name": "Headless result selection"
+          },
+          {
+            "id": "bindings",
+            "name": "Native trigger bindings"
+          },
+          {
+            "id": "display",
+            "name": "Direct wheel display"
+          },
+          {
+            "id": "aggregate",
+            "name": "Optional aggregate display"
+          },
+          {
+            "id": "text",
+            "name": "Basic Twitch announcements"
+          },
+          {
+            "id": "routing",
+            "name": "Optional routed announcements"
+          },
+          {
+            "id": "checklist",
+            "name": "Optional checklist additions"
+          },
+          {
+            "id": "sound",
+            "name": "Optional Sound Player result sound"
+          },
+          {
+            "id": "chat-settings",
+            "name": "Chat delivery settings"
+          },
+          {
+            "id": "clear-recovery",
+            "name": "Clear local wheel"
+          },
+          {
+            "id": "checklist-recovery",
+            "name": "Recover retained checklist addition"
+          },
+          {
+            "id": "operation-initialize",
+            "name": "Initialize"
+          },
+          {
+            "id": "operation-configure",
+            "name": "Configure"
+          },
+          {
+            "id": "operation-health",
+            "name": "Health"
+          },
+          {
+            "id": "operation-upsert-binding",
+            "name": "Upsert Binding"
+          },
+          {
+            "id": "operation-delete-binding",
+            "name": "Delete Binding"
+          },
+          {
+            "id": "operation-enable-binding",
+            "name": "Enable Binding"
+          },
+          {
+            "id": "operation-disable-binding",
+            "name": "Disable Binding"
+          },
+          {
+            "id": "operation-binding-health",
+            "name": "Binding Health"
+          }
         ]
       },
       "dependencies": {
-        "modules": {
-          "universal-dock": "^1.1.0"
-        },
+        "modules": {},
         "optionalModules": {
           "source-modules": "^1.0.0",
-          "universal-overlay": "^1.0.0"
+          "universal-overlay": "^1.0.0",
+          "redeem-checklist": "^1.1.0",
+          "chat-routing": "^1.0.1",
+          "universal-dock": "^1.1.0",
+          "sound-player": "^1.2.0"
         },
         "capabilities": {},
-        "companion": ">=1.3.0"
+        "companion": ">=1.10.0"
       },
       "provides": [],
       "streamerbot": {
@@ -3501,16 +3618,25 @@
           "Wheel - Health",
           "Wheel - Spin",
           "Wheel - Clear",
-          "Wheel - Trigger Adapter"
+          "Wheel - Trigger Adapter",
+          "Wheel - Retry Checklist",
+          "Wheel - Upsert Binding",
+          "Wheel - Delete Binding",
+          "Wheel - Enable Binding",
+          "Wheel - Disable Binding",
+          "Wheel - Binding Health",
+          "Wheel - Run Binding",
+          "Wheel - Send Chat",
+          "Wheel - Basic Chat"
         ]
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/wheel-v2.1.4/wheel-2.1.4.streammodule",
-        "sha256": "95296eac8cd913558b12dd573fa7db0c6c3e22b70aaa718f17dc573c777eab1d"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/wheel-v2.9.0/wheel-2.9.0.streammodule",
+        "sha256": "28d2adc3254073ff5d26fc61a3654849a31b04ce3f7c7a1f3d68cb7ee20619e8"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     }
   ]

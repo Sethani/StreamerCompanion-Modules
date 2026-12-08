@@ -1202,6 +1202,136 @@
       }
     },
     {
+      "id": "daily-checkin",
+      "name": "Stream Check-in",
+      "version": "1.6.0",
+      "description": "Count participation once per stream through chat or a selected channel-point reward.",
+      "author": "Sethani",
+      "category": "People",
+      "integrations": {
+        "schemaVersion": 1,
+        "phoneDeck": {
+          "transport": "streamerbot",
+          "controls": [
+            {
+              "id": "enable",
+              "name": "Enable stream check-in",
+              "kind": "button"
+            },
+            {
+              "id": "disable",
+              "name": "Pause stream check-in",
+              "kind": "button"
+            },
+            {
+              "id": "status",
+              "name": "Stream check-in totals",
+              "kind": "widget"
+            },
+            {
+              "id": "new-stream",
+              "name": "Start new check-in stream round",
+              "kind": "button"
+            }
+          ]
+        },
+        "setup": [],
+        "legacyRequired": [
+          "streamerbot-websocket"
+        ],
+        "legacyOptional": [
+          "universal-dock",
+          "chat-routing"
+        ],
+        "features": [
+          {
+            "id": "settings",
+            "name": "Check-in settings"
+          },
+          {
+            "id": "command",
+            "name": "Command input"
+          },
+          {
+            "id": "first-chat",
+            "name": "First-chat input"
+          },
+          {
+            "id": "redeem",
+            "name": "Optional reward input"
+          },
+          {
+            "id": "stream",
+            "name": "Automatic stream rounds"
+          },
+          {
+            "id": "health",
+            "name": "Check-in status"
+          },
+          {
+            "id": "text",
+            "name": "Basic Twitch replies"
+          },
+          {
+            "id": "routing",
+            "name": "Optional routed replies"
+          },
+          {
+            "id": "chat-settings",
+            "name": "Chat delivery settings"
+          },
+          {
+            "id": "enable",
+            "name": "Enable check-in"
+          },
+          {
+            "id": "pause",
+            "name": "Pause check-in"
+          },
+          {
+            "id": "new-stream",
+            "name": "Confirmed new stream round"
+          }
+        ]
+      },
+      "dependencies": {
+        "modules": {},
+        "optionalModules": {
+          "universal-dock": "^1.1.1",
+          "chat-routing": "^1.0.1"
+        },
+        "capabilities": {},
+        "companion": ">=1.10.0"
+      },
+      "provides": [],
+      "streamerbot": {
+        "minimumVersion": "1.0.0",
+        "requiredActions": [
+          "Daily Check-in - Engine",
+          "Daily Check-in - Initialize",
+          "Daily Check-in - Health",
+          "Daily Check-in - Configure",
+          "Daily Check-in - Enable",
+          "Daily Check-in - Disable",
+          "Daily Check-in - Command",
+          "Daily Check-in - Chat",
+          "Daily Check-in - Stream Online",
+          "Daily Check-in - Redeem",
+          "Daily Check-in - New Stream",
+          "Daily Check-in - Send Chat",
+          "Daily Check-in - Basic Chat"
+        ]
+      },
+      "package": {
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/daily-checkin-v1.6.0/daily-checkin-1.6.0.streammodule",
+        "sha256": "1bf1df4ec411239fee837d7afa494fe70c46a49c0cbb10a1d1a287efd0133fa0"
+      },
+      "source": {
+        "repository": "Sethani/StreamerCompanion",
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
+      }
+    },
+    {
       "id": "embedded-widgets",
       "name": "Embedded Widgets",
       "version": "1.0.2",

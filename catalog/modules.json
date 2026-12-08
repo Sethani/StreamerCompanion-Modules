@@ -1837,7 +1837,7 @@
     {
       "id": "pokemon-encounters",
       "name": "Pokemon Encounters",
-      "version": "1.7.6",
+      "version": "1.9.1",
       "description": "Shows Pokemon Community Game encounters, type icons, and animated viewer ball throws.",
       "author": "Sethani",
       "category": "Games",
@@ -1861,32 +1861,53 @@
         "setup": [
           {
             "id": "pokemon-community-game",
-            "name": "Pokemon Community Game",
-            "required": true
+            "name": "Pokemon Community Game (live input only)",
+            "required": false
           }
         ],
         "legacyRequired": [
-          "universal-dock",
           "streamerbot-websocket"
         ],
         "legacyOptional": [
           "pokeapi",
           "universal-overlay",
-          "source-modules"
+          "source-modules",
+          "universal-dock"
+        ],
+        "features": [
+          {
+            "id": "settings",
+            "name": "Encounter settings"
+          },
+          {
+            "id": "display",
+            "name": "Direct renderer and cached assets"
+          },
+          {
+            "id": "input",
+            "name": "Native live chat adapter"
+          },
+          {
+            "id": "initialize",
+            "name": "Initial aggregate routing setup"
+          },
+          {
+            "id": "aggregate",
+            "name": "Universal Overlay integration"
+          }
         ]
       },
       "dependencies": {
-        "modules": {
-          "universal-dock": "^1.0.0"
-        },
+        "modules": {},
         "optionalModules": {
           "universal-overlay": "^1.0.0",
-          "source-modules": "^1.0.0"
+          "source-modules": "^1.0.0",
+          "universal-dock": "^1.0.0"
         },
         "capabilities": {
           "embedded-node": "required"
         },
-        "companion": ">=1.3.1"
+        "companion": ">=1.10.0"
       },
       "provides": [
         "pokemon-encounters",
@@ -1894,18 +1915,15 @@
       ],
       "streamerbot": {
         "minimumVersion": "1.0.0",
-        "requiredActions": [
-          "Pokemon Encounters - Chat",
-          "Pokemon Encounters - Initialize"
-        ]
+        "requiredActions": []
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/pokemon-encounters-v1.7.6/pokemon-encounters-1.7.6.streammodule",
-        "sha256": "217d6e2b7f1aca13723929a6660020939fe6ae4da96b3e376e4e7fd2581c5780"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/pokemon-encounters-v1.9.1/pokemon-encounters-1.9.1.streammodule",
+        "sha256": "11cbd26599c35412151d6a551bbefef0c25fb70f053607dd3d9b58fb60c8f6bb"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

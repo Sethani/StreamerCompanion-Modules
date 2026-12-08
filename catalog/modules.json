@@ -2942,8 +2942,8 @@
     {
       "id": "stream-launch",
       "name": "Stream Launch",
-      "version": "1.0.3",
-      "description": "Start a guided OBS stream with Countdown, optional Spotify music and follow-up actions.",
+      "version": "1.3.0",
+      "description": "Launch an OBS stream with optional Countdown, Spotify fade and private follow-up steps.",
       "author": "Sethani",
       "category": "Stream",
       "integrations": {
@@ -2965,25 +2965,46 @@
         },
         "setup": [],
         "legacyRequired": [
-          "universal-dock",
-          "countdown",
           "streamerbot-websocket"
         ],
         "legacyOptional": [
           "spotify",
-          "private-followup-action"
+          "private-followup-action",
+          "universal-dock",
+          "countdown"
+        ],
+        "features": [
+          {
+            "id": "configuration",
+            "name": "Open launch settings"
+          },
+          {
+            "id": "launch",
+            "name": "OBS launch actions"
+          },
+          {
+            "id": "countdown-step",
+            "name": "Optional Countdown step"
+          },
+          {
+            "id": "spotify-step",
+            "name": "Optional Spotify fade step"
+          },
+          {
+            "id": "operation-initialize-launch",
+            "name": "Initialize Launch"
+          }
         ]
       },
       "dependencies": {
-        "modules": {
-          "countdown": "^1.1.0",
-          "universal-dock": "^1.0.0"
-        },
+        "modules": {},
         "optionalModules": {
-          "spotify": "^2.0.1"
+          "spotify": "^2.0.1",
+          "universal-dock": "^1.0.0",
+          "countdown": "^1.1.0"
         },
         "capabilities": {},
-        "companion": ">=1.3.0"
+        "companion": ">=1.9.0"
       },
       "provides": [],
       "streamerbot": {
@@ -2998,12 +3019,12 @@
         ]
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/stream-launch-v1.0.3/stream-launch-1.0.3.streammodule",
-        "sha256": "19f47a8273713f12f59762880d290d49da039c9ddc3e59865cd5445c5ec8e00a"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/stream-launch-v1.3.0/stream-launch-1.3.0.streammodule",
+        "sha256": "e568d79c20dcba3d933ce9ba0dd09f062b2eaf8094fccad427cad7e6f81f0a97"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

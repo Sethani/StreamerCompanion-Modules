@@ -480,7 +480,7 @@
     {
       "id": "bouncing-avatar",
       "name": "Bouncing Avatar",
-      "version": "1.0.2",
+      "version": "1.2.0",
       "description": "A bouncing image with private uploads, scene visibility and optional colour changes.",
       "author": "Sethani",
       "category": "Effects",
@@ -498,19 +498,37 @@
         },
         "setup": [],
         "legacyRequired": [],
-        "legacyOptional": []
+        "legacyOptional": [
+          "universal-dock",
+          "universal-overlay",
+          "source-modules"
+        ],
+        "features": [
+          {
+            "id": "editing",
+            "name": "Image library and settings"
+          },
+          {
+            "id": "direct-display",
+            "name": "Direct avatar display"
+          },
+          {
+            "id": "aggregate-display",
+            "name": "Display through Universal Overlay"
+          }
+        ]
       },
       "dependencies": {
-        "modules": {
+        "modules": {},
+        "optionalModules": {
           "universal-dock": "^1.0.0",
           "universal-overlay": "^1.0.0",
           "source-modules": "^1.0.0"
         },
-        "optionalModules": {},
         "capabilities": {
           "embedded-node": "required"
         },
-        "companion": ">=1.3.1"
+        "companion": ">=1.8.0"
       },
       "provides": [
         "bouncing-avatar"
@@ -520,12 +538,12 @@
         "requiredActions": []
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/bouncing-avatar-v1.0.2/bouncing-avatar-1.0.2.streammodule",
-        "sha256": "052d67f68db6c53fe01188c14f5b26bf709145ed5f30fcef6bc416670495f40d"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/bouncing-avatar-v1.2.0/bouncing-avatar-1.2.0.streammodule",
+        "sha256": "05bf73872c56a82bf98179344769b7f4ca60eed6b5993c6d4e42d5d9a0175ff3"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

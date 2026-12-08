@@ -2598,7 +2598,7 @@
     {
       "id": "sound-player",
       "name": "Sound Player",
-      "version": "1.1.1",
+      "version": "1.3.0",
       "description": "Play sound effects and weighted sound pools with shared volume and phone controls.",
       "author": "Sethani",
       "category": "Media",
@@ -2641,24 +2641,69 @@
         },
         "setup": [],
         "legacyRequired": [
-          "universal-dock",
           "streamerbot-websocket"
         ],
         "legacyOptional": [
           "source-modules",
-          "universal-overlay"
+          "universal-overlay",
+          "universal-dock"
+        ],
+        "features": [
+          {
+            "id": "editor",
+            "name": "Sound library editor"
+          },
+          {
+            "id": "initialize",
+            "name": "Sound: Initialize"
+          },
+          {
+            "id": "health",
+            "name": "Sound: Health"
+          },
+          {
+            "id": "settings",
+            "name": "Sound: Configure"
+          },
+          {
+            "id": "stop-recovery",
+            "name": "Sound: Stop"
+          },
+          {
+            "id": "volume",
+            "name": "Sound: Set Volume"
+          },
+          {
+            "id": "renderer",
+            "name": "Sound: Renderer"
+          },
+          {
+            "id": "play",
+            "name": "Sound: Play"
+          },
+          {
+            "id": "pool",
+            "name": "Sound: Play Pool"
+          },
+          {
+            "id": "assigned",
+            "name": "Sound: Play Assigned"
+          },
+          {
+            "id": "adapter",
+            "name": "Sound: Trigger Adapter"
+          }
         ]
       },
       "dependencies": {
-        "modules": {
-          "universal-dock": "^1.1.1"
-        },
+        "modules": {},
         "optionalModules": {
           "source-modules": "^1.1.0",
-          "universal-overlay": "^1.1.0"
+          "universal-overlay": "^1.1.0",
+          "universal-dock": "^1.1.1"
         },
         "capabilities": {},
-        "companion": ">=1.4.0"
+        "companion": ">=1.10.0"
       },
       "provides": [],
       "streamerbot": {
@@ -2678,12 +2723,12 @@
         ]
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/sound-player-v1.1.1/sound-player-1.1.1.streammodule",
-        "sha256": "b49d484944b500e5849910bc3ffbe6db406e4b3602601ef417149e65792dc2f0"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/sound-player-v1.3.0/sound-player-1.3.0.streammodule",
+        "sha256": "e17fe5ea7b979dcf17e607ded1d20268e860446265f1810f9223c77432c34710"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

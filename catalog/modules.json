@@ -1627,8 +1627,8 @@
     {
       "id": "named-timers",
       "name": "Named Timers",
-      "version": "1.0.3",
-      "description": "Create named timers and manage queued language timing with chat and shared-overlay controls.",
+      "version": "1.5.0",
+      "description": "Create named timers with optional chat replies, audience display and queued language rewards.",
       "author": "Sethani",
       "category": "Activities",
       "integrations": {
@@ -1650,26 +1650,75 @@
         },
         "setup": [],
         "legacyRequired": [
-          "chat-routing",
-          "universal-dock",
           "streamerbot-websocket"
         ],
         "legacyOptional": [
           "source-modules",
-          "universal-overlay"
+          "universal-overlay",
+          "universal-dock",
+          "chat-routing"
+        ],
+        "features": [
+          {
+            "id": "controls",
+            "name": "Named timer controls"
+          },
+          {
+            "id": "deadlines",
+            "name": "Timer expiry checks"
+          },
+          {
+            "id": "commands",
+            "name": "Native timer commands"
+          },
+          {
+            "id": "owned",
+            "name": "Owned audience timers"
+          },
+          {
+            "id": "display",
+            "name": "Direct timer display"
+          },
+          {
+            "id": "language",
+            "name": "Optional language reward queue"
+          },
+          {
+            "id": "health",
+            "name": "Republish timer status"
+          },
+          {
+            "id": "text",
+            "name": "Basic Twitch replies"
+          },
+          {
+            "id": "routing",
+            "name": "Optional routed replies"
+          },
+          {
+            "id": "aggregate",
+            "name": "Optional aggregate timer display"
+          },
+          {
+            "id": "chat-settings",
+            "name": "Chat delivery settings"
+          },
+          {
+            "id": "operation-initialize",
+            "name": "Initialize"
+          }
         ]
       },
       "dependencies": {
-        "modules": {
-          "chat-routing": "^1.0.1",
-          "universal-dock": "^1.1.0"
-        },
+        "modules": {},
         "optionalModules": {
           "source-modules": "^1.0.0",
-          "universal-overlay": "^1.0.0"
+          "universal-overlay": "^1.0.0",
+          "universal-dock": "^1.1.0",
+          "chat-routing": "^1.0.1"
         },
         "capabilities": {},
-        "companion": ">=1.3.1"
+        "companion": ">=1.9.0"
       },
       "provides": [],
       "streamerbot": {
@@ -1684,16 +1733,20 @@
           "Timers - Publish Overlay State",
           "Named Timers - Queue Language",
           "Named Timers - Check Languages",
-          "Named Timers - Language Trigger Adapter"
+          "Named Timers - Language Trigger Adapter",
+          "Named Timers - Set Owned Timer",
+          "Named Timers - Clear Owned Timer",
+          "Named Timers - Send Chat",
+          "Named Timers - Basic Chat"
         ]
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/named-timers-v1.0.3/named-timers-1.0.3.streammodule",
-        "sha256": "115ffd15b3bf15790a6318753a99ecaa021118dd95d04aa4f2009c5597d9490e"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/named-timers-v1.5.0/named-timers-1.5.0.streammodule",
+        "sha256": "8274ab36f01691ea7f685467d0b55a9a81b8d2baecab5f5e0084799b05a1a872"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

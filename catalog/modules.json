@@ -1478,6 +1478,153 @@
       }
     },
     {
+      "id": "named-raffles",
+      "name": "Named Raffles",
+      "version": "1.5.0",
+      "description": "Save named raffles, collect chat entries and draw manually or after a timed entry window.",
+      "author": "Sethani",
+      "category": "Activities",
+      "integrations": {
+        "schemaVersion": 1,
+        "phoneDeck": {
+          "transport": "streamerbot",
+          "controls": [
+            {
+              "id": "open",
+              "name": "Open named raffle",
+              "kind": "form"
+            },
+            {
+              "id": "close",
+              "name": "Close raffle entries",
+              "kind": "form"
+            },
+            {
+              "id": "draw",
+              "name": "Draw raffle winner",
+              "kind": "form"
+            },
+            {
+              "id": "cancel",
+              "name": "Cancel raffle round",
+              "kind": "form"
+            },
+            {
+              "id": "status",
+              "name": "Named raffle status",
+              "kind": "widget"
+            }
+          ]
+        },
+        "setup": [],
+        "legacyRequired": [
+          "streamerbot-websocket"
+        ],
+        "legacyOptional": [
+          "named-timers",
+          "universal-dock",
+          "chat-routing"
+        ],
+        "features": [
+          {
+            "id": "settings",
+            "name": "Raffle settings"
+          },
+          {
+            "id": "entries",
+            "name": "Chat entry input"
+          },
+          {
+            "id": "rounds",
+            "name": "Manual rounds and draws"
+          },
+          {
+            "id": "deadlines",
+            "name": "Independent timed entry checker"
+          },
+          {
+            "id": "text",
+            "name": "Basic Twitch replies"
+          },
+          {
+            "id": "routing",
+            "name": "Optional routed replies"
+          },
+          {
+            "id": "timer-display",
+            "name": "Optional audience timer display"
+          },
+          {
+            "id": "close-recovery",
+            "name": "Close existing round"
+          },
+          {
+            "id": "cancel-recovery",
+            "name": "Cancel existing round"
+          },
+          {
+            "id": "draw-recovery",
+            "name": "Draw existing round"
+          },
+          {
+            "id": "chat-settings",
+            "name": "Chat delivery settings"
+          },
+          {
+            "id": "health",
+            "name": "Raffle health"
+          },
+          {
+            "id": "review",
+            "name": "Review saved entrants"
+          },
+          {
+            "id": "delete",
+            "name": "Delete inactive raffle"
+          }
+        ]
+      },
+      "dependencies": {
+        "modules": {},
+        "optionalModules": {
+          "named-timers": "^1.1.0",
+          "universal-dock": "^1.1.1",
+          "chat-routing": "^1.0.1"
+        },
+        "capabilities": {},
+        "companion": ">=1.9.0"
+      },
+      "provides": [],
+      "streamerbot": {
+        "minimumVersion": "1.0.0",
+        "requiredActions": [
+          "Raffles - Engine",
+          "Raffles - Initialize",
+          "Raffles - Health",
+          "Raffles - Upsert",
+          "Raffles - Open",
+          "Raffles - Close",
+          "Raffles - Draw",
+          "Raffles - Cancel",
+          "Raffles - Delete",
+          "Raffles - Review",
+          "Raffles - Entry",
+          "Raffles - Tick",
+          "Raffles - Enable Checker",
+          "Raffles - Send Chat",
+          "Raffles - Basic Chat"
+        ]
+      },
+      "package": {
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/named-raffles-v1.5.0/named-raffles-1.5.0.streammodule",
+        "sha256": "6509fb090821e6f85dcd2eff4244705b0ac58b0c5c37fc7281c0bfadeacaa3e5"
+      },
+      "source": {
+        "repository": "Sethani/StreamerCompanion",
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
+      }
+    },
+    {
       "id": "named-timers",
       "name": "Named Timers",
       "version": "1.0.3",

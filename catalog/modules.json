@@ -1409,7 +1409,7 @@
     {
       "id": "local-ai",
       "name": "Local AI",
-      "version": "1.0.2",
+      "version": "1.2.0",
       "description": "Optional local Ollama flavour for raid and shoutout messages, preserving deterministic fallback text.",
       "author": "Sethani",
       "category": "System",
@@ -1428,22 +1428,38 @@
         "setup": [
           {
             "id": "ollama",
-            "name": "Ollama and an installed model",
-            "required": true
+            "name": "Ollama and an installed model (AI generation only)",
+            "required": false
           }
         ],
         "legacyRequired": [],
-        "legacyOptional": []
+        "legacyOptional": [
+          "universal-dock"
+        ],
+        "features": [
+          {
+            "id": "settings",
+            "name": "Local AI settings"
+          },
+          {
+            "id": "fallback",
+            "name": "Deterministic fallback text"
+          },
+          {
+            "id": "generation",
+            "name": "Verified local AI backend and model"
+          }
+        ]
       },
       "dependencies": {
-        "modules": {
+        "modules": {},
+        "optionalModules": {
           "universal-dock": "^1.0.0"
         },
-        "optionalModules": {},
         "capabilities": {
           "embedded-node": "required"
         },
-        "companion": ">=1.3.1"
+        "companion": ">=1.8.0"
       },
       "provides": [
         "local-ai"
@@ -1453,12 +1469,12 @@
         "requiredActions": []
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/local-ai-v1.0.2/local-ai-1.0.2.streammodule",
-        "sha256": "4f63f37c972f3a0883ba740e57cf68655a8ac1773aa5ac1e7d870d4e73691671"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/local-ai-v1.2.0/local-ai-1.2.0.streammodule",
+        "sha256": "af1ac31f61d84d890eab1c959e550a0078402111a6f53ce13c6d8533685ff271"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

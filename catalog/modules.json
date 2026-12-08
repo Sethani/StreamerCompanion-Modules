@@ -991,7 +991,7 @@
     {
       "id": "controller-input",
       "name": "Controller Display",
-      "version": "1.1.4",
+      "version": "1.3.0",
       "description": "Show controller buttons and sticks in your stream overlay using Windows XInput.",
       "author": "Sethani",
       "category": "Games",
@@ -1018,28 +1018,44 @@
           ]
         },
         "setup": [],
-        "legacyRequired": [
-          "universal-dock"
-        ],
+        "legacyRequired": [],
         "legacyOptional": [
           "universal-overlay",
-          "source-modules"
+          "source-modules",
+          "universal-dock"
+        ],
+        "features": [
+          {
+            "id": "settings",
+            "name": "Controller settings"
+          },
+          {
+            "id": "live-capture",
+            "name": "Live controller capture"
+          },
+          {
+            "id": "direct-display",
+            "name": "Direct controller display service"
+          },
+          {
+            "id": "aggregate-display",
+            "name": "Controller through Universal Overlay"
+          }
         ]
       },
       "dependencies": {
-        "modules": {
-          "universal-dock": "^1.0.0"
-        },
+        "modules": {},
         "optionalModules": {
           "universal-overlay": "^1.0.0",
-          "source-modules": "^1.0.0"
+          "source-modules": "^1.0.0",
+          "universal-dock": "^1.0.0"
         },
         "capabilities": {
           "windows": "required",
           "powershell": "required",
           "embedded-node": "required"
         },
-        "companion": ">=1.3.1"
+        "companion": ">=1.8.0"
       },
       "provides": [
         "controller-input"
@@ -1049,12 +1065,12 @@
         "requiredActions": []
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/controller-input-v1.1.4/controller-input-1.1.4.streammodule",
-        "sha256": "cf64e4f6fc1462d31c0afff0e19610ff1fc71adef69a85aa8a827074895d4a59"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/controller-input-v1.3.0/controller-input-1.3.0.streammodule",
+        "sha256": "6643dd9b85ff032a55973a5d2f7bcf333c55744696667c959020631a03bb5d14"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

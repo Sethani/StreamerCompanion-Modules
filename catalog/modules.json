@@ -3030,7 +3030,7 @@
     {
       "id": "universal-dock",
       "name": "Universal Dock",
-      "version": "1.1.4",
+      "version": "1.2.0",
       "description": "Use installed module controls and Help together inside OBS.",
       "author": "Sethani",
       "category": "System",
@@ -3045,7 +3045,7 @@
         "modules": {},
         "optionalModules": {},
         "capabilities": {},
-        "companion": ">=1.4.1"
+        "companion": ">=1.5.0"
       },
       "provides": [
         "universal-dock",
@@ -3056,12 +3056,12 @@
         "requiredActions": []
       },
       "package": {
-        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/universal-dock-v1.1.4/universal-dock-1.1.4.streammodule",
-        "sha256": "fc1c4d5210e38486f97d31f68f10d3b5d7d8e060b5948c2863dc91de7a93bf16"
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/universal-dock-v1.2.0/universal-dock-1.2.0.streammodule",
+        "sha256": "e8b8e4cfdb949d6beb50e77115575e026381b4943ba725bde42c85e901864187"
       },
       "source": {
         "repository": "Sethani/StreamerCompanion",
-        "commit": "f6e80c64d5354ccbebfa53aa1e7270a365865514"
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
       }
     },
     {

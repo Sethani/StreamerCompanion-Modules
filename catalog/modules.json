@@ -314,6 +314,170 @@
       }
     },
     {
+      "id": "auto-shoutouts",
+      "name": "Auto Shoutouts",
+      "version": "1.4.0",
+      "description": "Choose shared follow lists, first-chat policy and shoutout effects.",
+      "author": "Sethani",
+      "category": "Chat",
+      "integrations": {
+        "schemaVersion": 1,
+        "phoneDeck": {
+          "transport": "streamerbot",
+          "controls": [
+            {
+              "id": "enable",
+              "name": "Enable first-chat shoutouts",
+              "kind": "button"
+            },
+            {
+              "id": "disable",
+              "name": "Pause first-chat shoutouts",
+              "kind": "button"
+            },
+            {
+              "id": "reset",
+              "name": "Clear shoutout session eligibility",
+              "kind": "button"
+            },
+            {
+              "id": "status",
+              "name": "Auto Shoutouts status",
+              "kind": "widget"
+            }
+          ]
+        },
+        "setup": [],
+        "legacyRequired": [
+          "streamerbot-websocket"
+        ],
+        "legacyOptional": [
+          "universal-dock",
+          "chat-routing"
+        ],
+        "features": [
+          {
+            "id": "configuration",
+            "name": "Settings and shared lists"
+          },
+          {
+            "id": "automation",
+            "name": "First-chat automation"
+          },
+          {
+            "id": "text",
+            "name": "Basic Twitch text"
+          },
+          {
+            "id": "routing",
+            "name": "Optional routed text"
+          },
+          {
+            "id": "clip",
+            "name": "Optional clip playback"
+          },
+          {
+            "id": "ai",
+            "name": "Optional AI wording (template fallback)"
+          },
+          {
+            "id": "chat-settings",
+            "name": "Chat delivery settings"
+          },
+          {
+            "id": "initialize",
+            "name": "Auto Shoutouts: Initialize"
+          },
+          {
+            "id": "health",
+            "name": "Auto Shoutouts: Health"
+          },
+          {
+            "id": "settings",
+            "name": "Auto Shoutouts: Configure"
+          },
+          {
+            "id": "enable",
+            "name": "Auto Shoutouts: Enable"
+          },
+          {
+            "id": "pause",
+            "name": "Auto Shoutouts: Disable"
+          },
+          {
+            "id": "reset-session",
+            "name": "Auto Shoutouts: Reset Session"
+          },
+          {
+            "id": "sync-follows",
+            "name": "Auto Shoutouts: Sync Follows"
+          },
+          {
+            "id": "add",
+            "name": "Auto Shoutouts: Add"
+          },
+          {
+            "id": "remove",
+            "name": "Auto Shoutouts: Remove"
+          },
+          {
+            "id": "exclude",
+            "name": "Auto Shoutouts: Exclude"
+          },
+          {
+            "id": "unexclude",
+            "name": "Auto Shoutouts: Unexclude"
+          }
+        ]
+      },
+      "dependencies": {
+        "modules": {},
+        "optionalModules": {
+          "shoutout-clips": "^2.4.0",
+          "local-ai": "^1.0.0",
+          "universal-dock": "^1.1.1",
+          "chat-routing": "^1.0.1"
+        },
+        "capabilities": {},
+        "companion": ">=1.10.0"
+      },
+      "provides": [],
+      "streamerbot": {
+        "minimumVersion": "1.0.0",
+        "requiredActions": [
+          "Auto Shoutouts - Engine",
+          "Auto Shoutouts - Initialize",
+          "Auto Shoutouts - Health",
+          "Auto Shoutouts - Configure",
+          "Auto Shoutouts - Enable",
+          "Auto Shoutouts - Disable",
+          "Auto Shoutouts - Reset Session",
+          "Auto Shoutouts - Sync Follows",
+          "Auto Shoutouts - Add",
+          "Auto Shoutouts - Remove",
+          "Auto Shoutouts - Exclude",
+          "Auto Shoutouts - Unexclude",
+          "Auto shoutout chat watcher",
+          "Sync auto shoutout follows",
+          "List auto shoutout follows",
+          "Add auto shoutout user",
+          "Remove auto shoutout user",
+          "Exclude auto shoutout user",
+          "Unexclude auto shoutout user",
+          "Auto Shoutouts - Send Chat",
+          "Auto Shoutouts - Basic Chat"
+        ]
+      },
+      "package": {
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/auto-shoutouts-v1.4.0/auto-shoutouts-1.4.0.streammodule",
+        "sha256": "ebf94556cdfa07d1eeb7617716b59e966bd00e60d654daf465bcc59629891d67"
+      },
+      "source": {
+        "repository": "Sethani/StreamerCompanion",
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
+      }
+    },
+    {
       "id": "bouncing-avatar",
       "name": "Bouncing Avatar",
       "version": "1.0.2",

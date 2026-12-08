@@ -2,6 +2,117 @@
   "schemaVersion": 1,
   "modules": [
     {
+      "id": "ad-break-timer",
+      "name": "Ad Break Timer",
+      "version": "1.2.0",
+      "description": "Optionally show confirmed Twitch ad time remaining using Named Timers.",
+      "author": "Sethani",
+      "category": "Activities",
+      "integrations": {
+        "schemaVersion": 1,
+        "phoneDeck": {
+          "transport": "streamerbot",
+          "controls": [
+            {
+              "id": "enable",
+              "name": "Show ad countdowns",
+              "kind": "button"
+            },
+            {
+              "id": "disable",
+              "name": "Hide ad countdowns",
+              "kind": "button"
+            },
+            {
+              "id": "preview",
+              "name": "Test ad countdown (30 seconds)",
+              "kind": "button"
+            },
+            {
+              "id": "status",
+              "name": "Ad countdown status",
+              "kind": "widget"
+            }
+          ]
+        },
+        "setup": [],
+        "legacyRequired": [
+          "streamerbot-websocket",
+          "named-timers"
+        ],
+        "legacyOptional": [
+          "universal-dock"
+        ],
+        "features": [
+          {
+            "id": "initialize",
+            "name": "Ad Timer: Initialize"
+          },
+          {
+            "id": "health",
+            "name": "Ad Timer: Health"
+          },
+          {
+            "id": "settings",
+            "name": "Ad Timer: Configure"
+          },
+          {
+            "id": "enable",
+            "name": "Ad Timer: Enable"
+          },
+          {
+            "id": "disable",
+            "name": "Ad Timer: Disable"
+          },
+          {
+            "id": "clear-recovery",
+            "name": "Ad Timer: Clear Preview"
+          },
+          {
+            "id": "event",
+            "name": "Ad Timer: Ad Run"
+          },
+          {
+            "id": "preview",
+            "name": "Preview audience timer"
+          }
+        ]
+      },
+      "dependencies": {
+        "modules": {
+          "named-timers": "^1.1.0"
+        },
+        "optionalModules": {
+          "universal-dock": "^1.1.1"
+        },
+        "capabilities": {},
+        "companion": ">=1.10.0"
+      },
+      "provides": [],
+      "streamerbot": {
+        "minimumVersion": "1.0.0",
+        "requiredActions": [
+          "Ad Break Timer - Engine",
+          "Ad Break Timer - Initialize",
+          "Ad Break Timer - Health",
+          "Ad Break Timer - Configure",
+          "Ad Break Timer - Enable",
+          "Ad Break Timer - Disable",
+          "Ad Break Timer - Preview",
+          "Ad Break Timer - Clear Preview",
+          "Ad Break Timer - Ad Run"
+        ]
+      },
+      "package": {
+        "url": "https://github.com/Sethani/StreamerCompanion-Modules/releases/download/ad-break-timer-v1.2.0/ad-break-timer-1.2.0.streammodule",
+        "sha256": "33a0826f91444b8dbae2a3e3a8b4b22c22405c8d02adc66d76f72b721bebc4ea"
+      },
+      "source": {
+        "repository": "Sethani/StreamerCompanion",
+        "commit": "94efea5806b11b4156ae4993c33ee227b43753e1"
+      }
+    },
+    {
       "id": "archipelago",
       "name": "Archipelago",
       "version": "1.0.12",
